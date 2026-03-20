@@ -4,6 +4,8 @@ A tiny CLI that adds "erator" to strings and keeps a history.
 
 ## Usage
 
+### CLI
+
 ```bash
 # Add "erator" to a string
 erator add moder
@@ -21,6 +23,22 @@ erator history
 erator clear
 ```
 
+### TUI
+
+Run the interactive terminal UI:
+
+```bash
+erator-tui
+```
+
+Controls:
+- Type to enter text
+- **Enter** - submit (adds "erator")
+- **Ctrl+D** - clear history
+- **Esc** / **Ctrl+C** - quit
+
+Both CLI and TUI share the same history.
+
 ## Build and Run Locally
 
 Requires [Rust](https://rustup.rs/).
@@ -31,12 +49,14 @@ git clone <repo-url>
 cd erator
 cargo build --release
 
-# Run directly
+# Run CLI
 ./target/release/erator add oper
 
-# Or install to your PATH
+# Run TUI
+./target/release/erator-tui
+
+# Or install both to your PATH
 cargo install --path .
-erator add oper
 ```
 
 ## History Location
